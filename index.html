@@ -411,8 +411,6 @@
   }
   .tg:hover { text-decoration: none; transform: translateY(-2px); filter: brightness(1.08); }
   .tg svg { width: 18px; height: 18px; }
-  /* Telegram button in place of a store badge (Android is in testing): the same height as the store badges */
-  .tg-badge { height: 44px; box-sizing: border-box; padding: 0 18px; border-radius: 10px; font-size: 15px; }
   .social { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 14px; }
   .social a {
     display: inline-flex; align-items: center; gap: 8px; padding: 7px 13px; border-radius: 999px;
@@ -478,18 +476,15 @@
           <span class="en">Battery cells, pack health, motors, charging and HV state — live on your phone through an inexpensive OBD-II adapter. No account, no cloud.</span>
           <span class="uk">Комірки батареї, стан пака, мотори, зарядка й HV — наживо на телефоні через недорогий OBD-II адаптер. Без акаунта й без хмари.</span>
         </p>
-        <!-- Офіційний значок App Store — без змін, лише обрізані прозорі поля. Android поки в закритому тестуванні
-             (Google Play ще не відкрив продакшн, 2026-11-17) → запис на тест через Telegram; T-CAN Lite прибрано. -->
+        <!-- Офіційні значки Google Play і App Store — без змін, лише обрізані прозорі поля.
+             Android у Google Play з 2026-12-02 (до того — запис на тест через Telegram); T-CAN Lite не публікується. -->
         <div class="stores">
           <div class="store-group">
             <span class="group-label">Android</span>
             <div class="badges">
-              <a class="badge" href="https://t.me/tcan_app?direct">
-                <span class="tg tg-badge">
-                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 11.4 20.6 4.3c.8-.3 1.5.2 1.2 1.4l-3 14.1c-.2 1-.8 1.2-1.6.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-1 .5l.3-4.7 8.6-7.8c.4-.3-.1-.5-.6-.2L7 13.8l-4.6-1.4c-1-.3-1-1 .6-1z"/></svg>
-                  <span class="en">Join the test</span><span class="uk">Долучитися до тесту</span>
-                </span>
-                <span><span class="en">In testing · message us</span><span class="uk">У тестуванні · напишіть нам</span></span>
+              <a class="badge" href="https://play.google.com/store/apps/details?id=app.tcan">
+                <img src="assets/img/badges/google-play.png" alt="Get it on Google Play" width="562" height="166">
+                <span>T-CAN</span>
               </a>
             </div>
           </div>
@@ -758,7 +753,7 @@
     <div class="wrap">
       <div class="kicker"><span class="en">The app</span><span class="uk">Застосунок</span></div>
       <h2><span class="en">One app, everything included</span><span class="uk">Одна версія — усе включено</span></h2>
-      <p class="lead"><span class="en">One purchase, no subscription. Available on iPhone now; the Android version is in testing — message us on Telegram if you'd like to try it.</span><span class="uk">Одна покупка, без підписки. Уже є на iPhone; версія для Android зараз у тестуванні — напишіть нам у Telegram, якщо хочете спробувати.</span></p>
+      <p class="lead"><span class="en">One purchase, no subscription. Available on Android and iPhone.</span><span class="uk">Одна покупка, без підписки. Є на Android та iPhone.</span></p>
       <div class="editions single">
         <article class="card edition full reveal">
           <span class="tag"><span class="en">Everything included</span><span class="uk">Усе включено</span></span>
@@ -770,11 +765,8 @@
             <li><span class="en">CAN logger, raw frames, PNG / PDF snapshots</span><span class="uk">CAN-логер, сирі кадри, знімки PNG / PDF</span></li>
           </ul>
           <div class="badges">
+            <a class="badge" href="https://play.google.com/store/apps/details?id=app.tcan"><img src="assets/img/badges/google-play.png" alt="Get it on Google Play" width="562" height="166"></a>
             <a class="badge" href="https://apps.apple.com/app/id6827252478"><img src="assets/img/badges/app-store.svg" alt="Download on the App Store" width="120" height="40"></a>
-            <a class="tg tg-badge" href="https://t.me/tcan_app?direct">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 11.4 20.6 4.3c.8-.3 1.5.2 1.2 1.4l-3 14.1c-.2 1-.8 1.2-1.6.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-1 .5l.3-4.7 8.6-7.8c.4-.3-.1-.5-.6-.2L7 13.8l-4.6-1.4c-1-.3-1-1 .6-1z"/></svg>
-              <span class="en">Android · join the test</span><span class="uk">Android · долучитися до тесту</span>
-            </a>
           </div>
         </article>
       </div>
